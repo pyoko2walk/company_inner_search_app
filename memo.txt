@@ -6,4 +6,13 @@ env\scripts\activate.bat
 streamlit run main.py
 Ctrl + C で停止
 
-https://github.com/pyoko2walk/company_inner_search_app.git
+
+
+GitHubでリポジトリを作成
+　Repository name：company_inner_search_app
+　Add a README file：チェック
+　Add .gitignore：Python
+
+git clone https://github.com/pyoko2walk/company_inner_search_app.git
+　fatal: destination path 'company_inner_search_app' already exists and is not an empty directory.
+
