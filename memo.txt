@@ -1,0 +1,9 @@
+cd company_inner_search_app
+* python -m venv env
+env\scripts\activate.bat
+* pip install -r requirements_windows.txt
+* pip freeze > requirements.txt
+streamlit run main.py
+Ctrl + C で停止
+
+https://github.com/pyoko2walk/company_inner_search_app.git
